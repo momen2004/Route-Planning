@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\main.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\main.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/main.cpp",
+  "output": "CMakeFiles/DA_Project.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\GraphStructure\\graph.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\GraphStructure\\graph.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/GraphStructure/graph.cpp",
+  "output": "CMakeFiles/DA_Project.dir/GraphStructure/graph.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\GraphStructure\\loadGraph.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\GraphStructure\\loadGraph.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/GraphStructure/loadGraph.cpp",
+  "output": "CMakeFiles/DA_Project.dir/GraphStructure/loadGraph.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\GraphStructure\\mutablePriorityQueue.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\GraphStructure\\mutablePriorityQueue.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/GraphStructure/mutablePriorityQueue.cpp",
+  "output": "CMakeFiles/DA_Project.dir/GraphStructure/mutablePriorityQueue.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\BatchMode\\batch.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\BatchMode\\batch.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/BatchMode/batch.cpp",
+  "output": "CMakeFiles/DA_Project.dir/BatchMode/batch.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\MenuMode\\menu.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\MenuMode\\menu.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/MenuMode/menu.cpp",
+  "output": "CMakeFiles/DA_Project.dir/MenuMode/menu.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\Algorithms\\algorithms.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\Algorithms\\algorithms.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/Algorithms/algorithms.cpp",
+  "output": "CMakeFiles/DA_Project.dir/Algorithms/algorithms.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\DisplayOutput\\displayBatch.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\DisplayOutput\\displayBatch.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/DisplayOutput/displayBatch.cpp",
+  "output": "CMakeFiles/DA_Project.dir/DisplayOutput/displayBatch.cpp.obj"
+},
+{
+  "directory": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/DA_Project.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\DA_Project.dir\\DisplayOutput\\displayMenu.cpp.obj -c C:\\Users\\PREDATOR\\OneDrive\\Desktop\\Porto\\DA2425_PRJ1_G42\\SourceCode\\DisplayOutput\\displayMenu.cpp",
+  "file": "C:/Users/PREDATOR/OneDrive/Desktop/Porto/DA2425_PRJ1_G42/SourceCode/DisplayOutput/displayMenu.cpp",
+  "output": "CMakeFiles/DA_Project.dir/DisplayOutput/displayMenu.cpp.obj"
+}
+]

@@ -1,0 +1,18 @@
+# ninja log v6
+20	759	7654640578904370	CMakeFiles/DA_Project.dir/GraphStructure/mutablePriorityQueue.cpp.obj	563767a19d695911
+12	774	7654640578824370	CMakeFiles/DA_Project.dir/GraphStructure/graph.cpp.obj	309d6ab4b44a9f4f
+15	808	7654640578854361	CMakeFiles/DA_Project.dir/GraphStructure/loadGraph.cpp.obj	60c3c3efcb254780
+6	892	7654640578757469	CMakeFiles/DA_Project.dir/main.cpp.obj	fac2986720287c23
+39	941	7654640579094382	CMakeFiles/DA_Project.dir/DisplayOutput/displayBatch.cpp.obj	607a7b5a204a0f35
+30	956	7654640579004724	CMakeFiles/DA_Project.dir/MenuMode/menu.cpp.obj	fe9bd72890c89039
+26	978	7654640578964396	CMakeFiles/DA_Project.dir/BatchMode/batch.cpp.obj	94fc73f6e83446fc
+34	1000	7654640579044383	CMakeFiles/DA_Project.dir/Algorithms/algorithms.cpp.obj	3b7cd44f91b4033d
+44	1018	7654640579134385	CMakeFiles/DA_Project.dir/DisplayOutput/displayMenu.cpp.obj	dce15c06d8672f69
+1018	1338	7654640588884414	DA_Project.exe	58fec1c7601fd0d2
+12	465	7654642705470348	CMakeFiles/DA_Project.dir/main.cpp.obj	fac2986720287c23
+466	612	7654642710000360	DA_Project.exe	58fec1c7601fd0d2
+38	440	7654642849369325	CMakeFiles/DA_Project.dir/main.cpp.obj	fac2986720287c23
+441	641	7654642853400853	DA_Project.exe	58fec1c7601fd0d2
+42	393	7654642946756103	CMakeFiles/DA_Project.dir/main.cpp.obj	fac2986720287c23
+394	525	7654642950269769	DA_Project.exe	58fec1c7601fd0d2
+8	370	7654643469075902	CMakeFiles/DA_Project.dir/main.cpp.obj	fac2986720287c23
